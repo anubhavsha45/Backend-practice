@@ -1,0 +1,20 @@
+[
+  {
+    "id": 0,
+    "name": "MS Dhoni",
+    "role": "WK-BATSMAN",
+    "skills": "cool and calm"
+  },
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "role": "batsman",
+    "skills": "Aggresive mindset in the field"
+  },
+  {
+    "id": 2,
+    "name": "Rohit sharma",
+    "role": "Opener",
+    "skills": "Takes the pressure on the bowler"
+  }
+]
